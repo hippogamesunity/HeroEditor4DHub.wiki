@@ -1,2 +1,5 @@
-Compatibility with LWRP (purple sprites/materials, missed eyes)
-After enabling LWRP you should fix all user shaders by replacing "LightMode" = "ForwardBase" with "RenderPipeline" = "LightweightPipeline" (mainly GrayPaint.shader). Also make sure you've set Auto Graphic API (Player Settings).
+### No eyes in builds
+Make sure you've set Auto Graphic API (Player Settings).
+
+### Compatibility with LWRP (purple eyes)
+After enabling LWRP you should fix all user shaders by replacing "LightMode" = "ForwardBase" with "RenderPipeline" = "LightweightPipeline" (mainly GrayPaint.shader).

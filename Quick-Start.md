@@ -1,1 +1,1 @@
-Wanny save your time? Just open and run our **QuickStart** scene (included)!
+Wanna save your time? Just open and run our **QuickStart** scene (included)!

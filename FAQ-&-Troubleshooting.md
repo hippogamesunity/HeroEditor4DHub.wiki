@@ -11,4 +11,4 @@ Update Unity. Set **Scripting Backend = IL2CPP** and choose **.NET 4.x**.
 Include **Newtonsoft.Json.dll** to builds. Is this package was already included from Package Manager, simply exclude **Newtonsoft.Json.dll** from builds.
 
 ### UI issues (white rects, missed panels)
-Select HeroEditor4D\FantasyHeroes\Atlases\**UI.atlas** and check **Include in Build** (if you really need it for your game).
+Select HeroEditor4D/FantasyHeroes/Atlases/**UI.atlas** and check **Include in Build** (if you really need it for your game).

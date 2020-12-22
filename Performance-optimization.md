@@ -4,3 +4,5 @@ What may be the final size of the asset in you builds?
 Well, for example, all sprites from the asset packed to atlases will take about **30-40 Mb** of your APK on Android. **BUT** these atlases will take about **1.5-2 Gb** of a device RAM when loaded to memory. This may be an issue for old devices.
 
 To optimize your build size simply remove unused sprites. You can delete unused sprites or you can disable default atlases and create custom atlases that will include only sprites that you need.
+
+Also don't forget to check **Profiler** inside Unity!

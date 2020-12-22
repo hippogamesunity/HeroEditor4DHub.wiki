@@ -1,0 +1,1 @@
+At first, make sure that all atlases from `Assets\HeroEditor4D\FantasyHeroes\Atlases` are set **Include in Build**. Then make sure that **Sprite Packer** is enabled (navigate to `Edit/Project Setitngs/Editor`).

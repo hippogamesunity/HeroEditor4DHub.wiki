@@ -6,3 +6,5 @@ Well, for example, all sprites from the asset packed to atlases will take about 
 To optimize your build size simply remove unused sprites. You can delete unused sprites or you can disable default atlases and create custom atlases that will include only sprites that you need. Alternatively, you can a new custom atlas from code using `SpriteAtlas API` based on the list of sprites used.
 
 Also don't forget to check **Profiler** inside Unity!
+
+[Unity: Android Optimization Guide](https://medium.com/ironequal/android-optimization-with-unity-3504b34f00b0)

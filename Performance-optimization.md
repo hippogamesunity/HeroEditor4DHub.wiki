@@ -8,5 +8,5 @@ To optimize your build size simply remove unused sprites. You can delete unused 
 Also don't forget to check **Profiler** inside Unity!
 
 More info:
-https://github.com/hippogamesunity/HeroEditor4DHub/wiki/Sprite-Mode-Mesh-Type
+[Unity: Sprite Mode/Mesh type](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/Sprite-Mode-Mesh-Type)
 [Unity: Android Optimization Guide](https://medium.com/ironequal/android-optimization-with-unity-3504b34f00b0)

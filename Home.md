@@ -1,1 +1,1 @@
-Welcome to the HeroEditor4DHub wiki! Refer to Pages section.
+Welcome to the **Fantasy Heroes 4D**  Wiki! Refer to **Pages** section.

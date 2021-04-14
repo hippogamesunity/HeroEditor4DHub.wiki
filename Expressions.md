@@ -1,4 +1,4 @@
-You'll find **Expressions** section of Character script.
+You'll find **Expressions** section of the Character script.
 **Expressions** list is a list of all possible expressions, each expression has **Name**, **Eyebrows**, **Eyes** and **Mouth** properties.
 The following expressions are default and must be always present: **Default**, **Angry**, **Dead**, **Happy**.
 You can add your custom expressions, just extend the list.

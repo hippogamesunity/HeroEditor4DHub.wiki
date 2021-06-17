@@ -2,6 +2,6 @@ Welcome to the **Fantasy Heroes 4D**  Wiki! Refer to **Pages** section.
 
 Just open **QuickStart.scene** if you're new to our Character Editor.
 
-If you have any issues, check out [FAQ](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/FAQ-&-Troubleshooting).
+If you have any issues, please check our [FAQ](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/FAQ-&-Troubleshooting) first.
 
 You can also join our [Discord](https://discord.gg/4ht2AhW) community!

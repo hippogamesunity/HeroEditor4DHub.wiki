@@ -11,7 +11,7 @@ Update Unity. Set **Scripting Backend = IL2CPP** and choose **.NET 4.x**.
 Include **Newtonsoft.Json.dll** to builds. If this package was already included from Package Manager, simply exclude **Newtonsoft.Json.dll** from builds.
 
 ### The name 'FSB' does not exist in the current context
-Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3td party asset) or just comment calls.
+Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3rd party asset) or just comment calls.
 
 ### UI issues (white rects, missed panels)
 Select `HeroEditor4D/FantasyHeroes/Atlases/UI.atlas` and check **Include in Build** (if you really need it for your game).

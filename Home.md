@@ -6,5 +6,5 @@ If you have any issues, please check our [FAQ](https://github.com/hippogamesunit
 
 You can also join our [Discord](https://discord.gg/4ht2AhW) community!
 
-Videos:
+### Videos:
 * [Hero Editor Tutorial: SpriteCollection, IconsCollection and how to add custom sprites](https://www.youtube.com/watch?v=NJEaifkn9DA)

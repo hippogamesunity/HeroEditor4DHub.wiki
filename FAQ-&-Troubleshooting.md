@@ -1,5 +1,5 @@
 ### Issues with Newtonsoft.Json
-If **com.unity.nuget.newtonsoft-json@2.0** is included to your project, find **Newtonsoft.Json.dll** in the asset folder and exclude it from builds.
+If **com.unity.nuget.newtonsoft-json@2.0** is already included to your project, find **Newtonsoft.Json.dll** in the asset folder and exclude it from builds.
 If **com.unity.nuget.newtonsoft-json@2.0** is not included to your project, find **Newtonsoft.Json.dll** in the asset folder and include it to builds.
 
 ### No eyes in builds

@@ -1,6 +1,7 @@
 ### Issues with Newtonsoft.Json
-If **com.unity.nuget.newtonsoft-json@2.0** is already included to your project, find **Newtonsoft.Json.dll** in the asset folder and exclude it from builds.
-If **com.unity.nuget.newtonsoft-json@2.0** is not included to your project, find **Newtonsoft.Json.dll** in the asset folder and include it to builds.
+* If **com.unity.nuget.newtonsoft-json@2.0** is already included to your project, find **Newtonsoft.Json.dll** in the asset folder and exclude it from builds.
+* If **com.unity.nuget.newtonsoft-json@2.0** is not included to your project, find **Newtonsoft.Json.dll** in the asset folder and include it to builds.
+* **com.unity.nuget.newtonsoft-json@2.0** may be included by default as a dependency via **packages-lock.json** in new projects.
 
 ### No eyes in builds
 Make sure you've set Auto Graphic API (Player Settings).

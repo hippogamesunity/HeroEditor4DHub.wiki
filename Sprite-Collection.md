@@ -4,4 +4,4 @@
 
 `SpriteCollection` has the `Instances` static property that makes all sprite collections available as a dictionary everywhere in your code. The `Instances` property is initialized in the `RuntimeInitializeOnLoad` method marked with the [RuntimeInitializeOnLoadMethod](https://docs.unity3d.com/ScriptReference/RuntimeInitializeOnLoadMethodAttribute.html) attribute, it will be executed after the `Awake` method has been invoked.
 
-You can disable `SpriteCollection` initialization by setting `SpriteCollection.AutoInitialize = false;` in any `Awake` method, then you should call `SpriteCollection.Initialize()` at any time before you start using it.
+You can disable `SpriteCollection` initialization by setting `SpriteCollection.AutoInitialize = false;` in any `Awake` method, then you should call `SpriteCollection.Initialize()` at any time before starting using it.

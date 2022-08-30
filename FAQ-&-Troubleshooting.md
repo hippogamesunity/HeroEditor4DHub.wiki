@@ -10,6 +10,7 @@ Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandalone
 ### No eyes in builds
 * Make sure you've set `Player Settings > Auto Graphic API`.
 * Navigate to `Graphics Settings > Always Included Shaders` and include `GrayPaint` shader.
+* Try switching to the the Built-in Render Pipeline
 
 ### Compatibility with LWRP (purple eyes)
 After enabling LWRP you should fix all user shaders by replacing _"LightMode" = "ForwardBase"_ with _"RenderPipeline" = "LightweightPipeline"_ (update GrayPaint.shader). Refer to GrayPaintLWRP.shader (included, the same folder).

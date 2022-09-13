@@ -12,8 +12,8 @@ Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandalone
 * Navigate to `Graphics Settings > Always Included Shaders` and include `GrayPaint` shader.
 * Try switching to the Built-in Render Pipeline (the shader tested with it and works 100%).
 
-### Compatibility with LWRP (purple eyes)
-After enabling LWRP you should fix all user shaders by replacing _"LightMode" = "ForwardBase"_ with _"RenderPipeline" = "LightweightPipeline"_ (update GrayPaint.shader). Refer to GrayPaintLWRP.shader (included, the same folder).
+### Compatibility with LWRP/URP (purple eyes)
+After enabling LWRP/URP you should fix all user shaders by replacing _"LightMode" = "ForwardBase"_ with _"RenderPipeline" = "LightweightPipeline" (or "UniversalPipeline")_ (update GrayPaint.shader). Refer to GrayPaintLWRP.shader (included, the same folder).
 
 ### Could not load file or assembly (HeroEditor.dll, HeroEditor.Common)
 Update Unity. Set **Scripting Backend = IL2CPP** and choose **.NET 4.x**.

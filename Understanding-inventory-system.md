@@ -1,6 +1,6 @@
-`Item` is item definition, a logical object that is unique to your game. Usually, `Item` has `Id` and `Count`. Player's items may be stored as a part of a player's profile in `PlayerPrefs`. Trader's items may be constant ("hard-coded") or generated at runtime based on player's progress.
+`Item` class is item definition, a logical object that is unique to your game. Usually, `Item` has `Id` and `Count`. Player's items may be stored as a part of a player's profile in `PlayerPrefs`. Trader's items may be constant ("hard-coded") or generated at runtime based on player's progress.
 
-`ItemParams` is item description. It may contain uniques information for your game like type, weight, price, attributes and other. A full list of all item parameters is some kind of item database and is usually constant (stored in game resources).
+`ItemParams` class is item description. It may contain uniques information for your game like type, weight, price, attributes and other. A full list of all item parameters is some kind of item database and is usually constant (stored in game resources).
 
 `ItemCollection` is a scriptable object stored in Redources that contains a list of `ItemParams`. You can use it if you want, or just make your own implementation.
 

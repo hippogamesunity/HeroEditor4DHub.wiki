@@ -10,8 +10,6 @@ While `Item` and `ItemParams` are LOGICAL objects, now we want to get some VISUA
 
 `SpriteCollection` is a list of all sprites available in Hero Editor. It's also a scriptable object. `ItemParams` class contains `SpriteId` property. Using it you can find `ItemSprite` in `SpriteCollection`.
 
-Nice, now we have following workflow. Knowing `Item.Id` we can find `ItemParams`. Knowng `ItemParams.SpriteId` we can find `ItemSprite` in `SpriteCollection`. Then we can can equip it on a character.
-
 `IconCollection` is a list of all icons available in Hero Editor. Icons are usually used in inventory systems. Please note, that sprites from `SpriteCollection` may be associated with multiple icons. For example, an armor sprite (atlas) has helmet, vest, bracers and leggings icons. `ItemParams` class contains `IconId` property. Using it you can find `ItemIcon` in `IconCollection`.
 
 Finally, our workflow is

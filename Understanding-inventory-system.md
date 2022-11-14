@@ -19,5 +19,5 @@ Finally, our workflow is:
 1) Define all `ItemParams` in `ItemCollection` scriptable object that is stored in **Resources**. You can use any external sources like Google Sheets, for example.
 2) Define player's profile and add a new property `List<Item> Items`, it's a list of items that a player owns.
 3) Knowing `Item.Id` find `ItemParams` in `ItemCollection`
-4) Knowing `ItemParams.SpriteId` find `ItemSprite` in `SpriteCollection`
-5) Knowing `ItemParams.IconId` find `ItemIcon` in `IconCollection`
+4) Knowing `ItemParams.SpriteId` find `ItemSprite` in `SpriteCollection` and equip characters
+5) Knowing `ItemParams.IconId` find `ItemIcon` in `IconCollection` and show in inventory

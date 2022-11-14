@@ -14,7 +14,7 @@ While `Item` and `ItemParams` are LOGICAL objects, now we want to get some VISUA
 
 `IconCollection` is a list of all icons available in Hero Editor. Icons are usually used in inventory systems. Please note, that sprites from `SpriteCollection` may be associated with multiple icons. For example, an armor sprite (atlas) has helmet, vest, bracers and leggings icons. `ItemParams` class contains `IconId` property. Using it you can find `ItemIcon` in `IconCollection`.
 
-# Workflow
+### Workflow
 Finally, our workflow is:
 1) Define all `ItemParams` in `ItemCollection` scriptable object that is stored in **Resources**. You can use any external sources like Google Sheets, for example.
 2) Define player's profile and add a new property `List<Item> Items`, it's a list of items that a player owns.

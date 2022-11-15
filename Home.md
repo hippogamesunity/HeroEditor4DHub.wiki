@@ -1,6 +1,6 @@
 Welcome to the **Fantasy Heroes 4D**  Wiki! For a table of content please navigate to **Pages** section.
 
-* The best place to start is **QuickStart** scene at the asset root folder.
+* The best place to start is **QuickStart** scene in the asset root folder.
 * If you have any issues with the asset, check [FAQ](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/FAQ-&-Troubleshooting) first.
 * For online help please join our [Discord](https://discord.gg/4ht2AhW) community!
 * If you're making an inventory system, refer to [Understanding inventory system](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/Understanding-inventory-system).

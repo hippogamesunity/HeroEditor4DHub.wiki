@@ -1,10 +1,9 @@
-Welcome to the **Fantasy Heroes 4D**  Wiki! Refer to **Pages** section.
+Welcome to the **Fantasy Heroes 4D**  Wiki! Refer to **Pages** section for a table of content.
 
-Just open **QuickStart.scene** if you're new to our Character Editor.
-
-If you have any issues, please check our [FAQ](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/FAQ-&-Troubleshooting) first.
-
-You can also join our [Discord](https://discord.gg/4ht2AhW) community!
+* The best place to start is **QuickStart** scene.
+* For online help please join our [Discord](https://discord.gg/4ht2AhW) community!
+* If you have any issues with the asset, check [FAQ](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/FAQ-&-Troubleshooting) first.
+* If you're making an inventory system, refer to [Understanding inventory system](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/Understanding-inventory-system).
 
 ### Videos:
 * [Unity Tutorial - Fantasy Heroes: 4-Direction Character Editor](https://www.youtube.com/watch?v=kSXCouZM3EA)

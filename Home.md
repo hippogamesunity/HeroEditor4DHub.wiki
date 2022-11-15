@@ -1,4 +1,4 @@
-Welcome to the **Fantasy Heroes 4D**  Wiki! Refer to **Pages** section for a table of content.
+Welcome to the **Fantasy Heroes 4D**  Wiki! For a table of content navigate to **Pages** section.
 
 * The best place to start is **QuickStart** scene.
 * For online help please join our [Discord](https://discord.gg/4ht2AhW) community!

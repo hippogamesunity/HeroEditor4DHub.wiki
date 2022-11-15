@@ -21,3 +21,6 @@ Finally, our workflow is:
 3) Knowing `Item.Id` find `ItemParams` in `ItemCollection`
 4) Knowing `ItemParams.SpriteId` find `ItemSprite` in `SpriteCollection` and equip characters
 5) Knowing `ItemParams.IconId` find `ItemIcon` in `IconCollection` and show in inventory
+
+### Notes
+`ItemCollection`, `SpriteCollection` and `IconCollection` have a static field `Active` that should be assigned from you main script. After this, you can use `Active` property anywhere with no need to have direct references to collections.

@@ -24,4 +24,4 @@ Finally, our workflow is:
 
 ### Notes
 * `ItemCollection`, `SpriteCollection` and `IconCollection` have a static field `Active` that should be assigned from you main script. After this, you can use `Active` property anywhere with no need to have direct references to collections.
-* `ItemCollection` can be linked with multiple instance of `SpriteCollection` and `IconCollection`. For example, you can mix fantasy and military sprites and icons to a single item collection.
+* `ItemCollection` can be linked with multiple instance of `SpriteCollection` and `IconCollection`. For example, you can merge fantasy and military sprites and icons to a single item collection.

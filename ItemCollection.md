@@ -23,5 +23,5 @@ Finally, our workflow is:
 5) Knowing `ItemParams.IconId` find `ItemIcon` in `IconCollection` and show in inventory
 
 ### Notes
-* `IconCollection` has a static field `Active` that should be assigned from you main script. After this, you can use `Active` property anywhere with no need to have direct references to collections.
+* `ItemCollection` has a static field `Active` that should be assigned from you main script. After this, you can use `Active` property anywhere with no need to have direct references to collections.
 * `ItemCollection` can be linked with multiple instance of `SpriteCollection` and `IconCollection`. For example, you can merge fantasy and military sprites and icons to a single item collection.

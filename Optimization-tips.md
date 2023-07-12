@@ -5,7 +5,7 @@ Well, for example, all sprites from the asset packed to atlases will take about 
 
 To optimize your build size simply remove unused sprites. You can delete unused sprites or you can disable default atlases (set `IncludeInBuild=False`) and create custom atlases that will include only sprites that you need. Alternatively, you can create a new custom atlas from code using [SpriteAtlas API](https://docs.unity3d.com/ScriptReference/U2D.SpriteAtlas.html) based on the list of sprites used.
 
-Also don't forget to use [Profiler](https://docs.unity3d.com/Manual/Profiler.html) and [Build Logs](https://docs.unity3d.com/Manual/LogFiles.html)!
+Also don't forget to use [Profiler](https://docs.unity3d.com/Manual/Profiler.html) and check [Build Logs](https://docs.unity3d.com/Manual/LogFiles.html)!
 
 More info:
 * [Sprite Mode Mesh type](https://github.com/hippogamesunity/HeroEditor4DHub/wiki/Sprite-Mode-Mesh-Type)

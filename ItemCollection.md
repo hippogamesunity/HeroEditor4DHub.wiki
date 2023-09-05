@@ -1,7 +1,7 @@
 ### Logical layer
 `Item` class is an item definition, a logical object that is unique to your game. Usually, `Item` has `Id` and `Count`. Player's items may be stored as a part of a player's profile in `PlayerPrefs`. Trader's items may be constant ("hard-coded") or generated at runtime based on the player's progress.
 
-`ItemParams` class an is item description. It may contain information about items that are unique to your game, like type, weight, price, attributes and other. A full list of all item parameters is some kind of item database and is usually constant (stored in game resources).
+`ItemParams` class is an item description. It may contain information about items that are unique to your game, like type, weight, price, attributes and other. A full list of all item parameters is some kind of item database and is usually constant (stored in game resources).
 
 `ItemCollection` is a scriptable object stored in **Resources** that contains a list of `ItemParams`. You can use it if you want, or just make your own implementation.
 
